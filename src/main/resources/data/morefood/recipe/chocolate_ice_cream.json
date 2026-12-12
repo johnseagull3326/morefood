@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+
+    "minecraft:snowball","minecraft:sugar","minecraft:milk_bucket","minecraft:bowl","morefood:chocolate"
+  ],
+  "result": {
+    "id": "morefood:chocolate_ice_cream"
+  }
+}

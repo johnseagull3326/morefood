@@ -27,5 +27,12 @@
 "item.morefood.caramel_candy": "Caramel Candy",
 "item.morefood.apple_juice": "Apple Cider",
 "item.morefood.toast": "Toast",  
+"item.morefood.ice_cream": "Ice Cream",  
+"item.morefood.chocolate_ice_cream": "Chocolate Ice Cream",  
+"item.morefood.berry_ice_cream": "Berry Ice Cream",  
+"item.morefood.veg_skewer_weak": "Vegetable Skewer",  
+"item.morefood.veg_skewer_strong": "Vegetable Skewer",  
+"item.morefood.cooked_veg_skewer_weak": "Cooked Vegetable Skewer",  
+"item.morefood.cooked_veg_skewer_strong": "Cooked Vegetable Skewer",  
 "item.null.null": "null" 
 } 

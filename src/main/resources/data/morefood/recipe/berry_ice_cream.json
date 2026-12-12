@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+
+    "minecraft:snowball","minecraft:sugar","minecraft:milk_bucket","minecraft:bowl","minecraft:sweet_berries"
+  ],
+  "result": {
+    "id": "morefood:berry_ice_cream"
+  }
+}

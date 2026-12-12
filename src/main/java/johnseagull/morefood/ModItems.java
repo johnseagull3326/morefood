@@ -12,10 +12,7 @@ import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.effect.MobEffectInstance;
 import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.food.FoodProperties;
-import net.minecraft.world.item.CreativeModeTab;
-import net.minecraft.world.item.Item;
-import net.minecraft.world.item.ItemStack;
-import net.minecraft.world.item.ItemUseAnimation;
+import net.minecraft.world.item.*;
 import net.minecraft.world.item.component.Consumable;
 import net.minecraft.world.item.component.Consumables;
 import net.minecraft.world.item.consume_effects.ApplyStatusEffectsConsumeEffect;
@@ -95,17 +92,46 @@ public class ModItems {
                     .build()
 
     ));
+
+    public static final Item VEG_SKEWER_WEAK = register("veg_skewer_weak", Item::new, new Item.Properties().food(
+            new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationModifier(0.5f)
+                    .build()
+
+    ));
     public static final Item VEG_SKEWER = register("veg_skewer", Item::new, new Item.Properties().food(
             new FoodProperties.Builder()
-                    .nutrition(0)
-                    .saturationModifier(0)
+                    .nutrition(5)
+                    .saturationModifier(0.5f)
+                    .build()
+
+    ));
+    public static final Item VEG_SKEWER_STRONG = register("veg_skewer_strong", Item::new, new Item.Properties().food(
+            new FoodProperties.Builder()
+                    .nutrition(6)
+                    .saturationModifier(0.5f)
+                    .build()
+
+    ));
+    public static final Item COOKED_VEG_SKEWER_WEAK = register("cooked_veg_skewer_weak", Item::new, new Item.Properties().food(
+            new FoodProperties.Builder()
+                    .nutrition(7)
+                    .saturationModifier(0.5f)
                     .build()
 
     ));
     public static final Item COOKED_VEG_SKEWER = register("cooked_veg_skewer", Item::new, new Item.Properties().food(
             new FoodProperties.Builder()
-                    .nutrition(0)
-                    .saturationModifier(0)
+                    .nutrition(8)
+                    .saturationModifier(0.5f)
+                    .build()
+
+    ));
+    public static final Item COOKED_VEG_SKEWER_STRONG = register("cooked_veg_skewer_strong", Item::new, new Item.Properties().food(
+            new FoodProperties.Builder()
+                    .nutrition(9)
+                    .saturationModifier(0.5f)
                     .build()
 
     ));
@@ -233,6 +259,26 @@ public class ModItems {
                         .build()
         ));
 
+    public static final Item ICE_CREAM = register("ice_cream",Item::new,new  Item.Properties().food(
+            new FoodProperties.Builder()
+                    .nutrition(4)
+                    .saturationModifier(0.75f)
+            .build()
+    ).usingConvertsTo(Items.BOWL));
+
+    public static final Item CHOCOLATE_ICE_CREAM = register("chocolate_ice_cream",Item::new,new  Item.Properties().food(
+            new FoodProperties.Builder()
+                    .nutrition(6)
+                    .saturationModifier(0.75f)
+                    .build()
+    ).usingConvertsTo(Items.BOWL));
+
+    public static final Item BERRY_ICE_CREAM = register("berry_ice_cream",Item::new,new  Item.Properties().food(
+            new FoodProperties.Builder()
+                    .nutrition(6)
+                    .saturationModifier(0.75f)
+                    .build()
+    ).usingConvertsTo(Items.BOWL));
 
     public static final ResourceKey<CreativeModeTab> MOREFOOD_KEY = ResourceKey.create(
         Registries.CREATIVE_MODE_TAB,
@@ -265,8 +311,13 @@ public static final CreativeModeTab MOREFOOD = CreativeModeTab.builder(CreativeM
                 output.accept(ModItems.COOKED_GRAND_ROAST);
                 output.accept(ModItems.GOLDEN_ROAST);
 
+                output.accept(ModItems.VEG_SKEWER_WEAK);
                 output.accept(ModItems.VEG_SKEWER);
+                output.accept(ModItems.VEG_SKEWER_STRONG);
+
+                output.accept(ModItems.COOKED_VEG_SKEWER_WEAK);
                 output.accept(ModItems.COOKED_VEG_SKEWER);
+                output.accept(ModItems.COOKED_VEG_SKEWER_STRONG);
 
                 output.accept(ModItems.SALT);
                 output.accept(ModItems.CARAMEL);
@@ -280,6 +331,9 @@ public static final CreativeModeTab MOREFOOD = CreativeModeTab.builder(CreativeM
 
                 output.accept(ModItems.APPLE_JUICE);
 
+                output.accept(ModItems.ICE_CREAM);
+                output.accept(ModItems.CHOCOLATE_ICE_CREAM);
+                output.accept(ModItems.BERRY_ICE_CREAM);
             })
             .build();
 
